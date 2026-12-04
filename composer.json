@@ -1,0 +1,50 @@
+{
+    "name": "digitalku-apps/module-api",
+    "description": "Digitalku API: personal tokens with limited permissions (Sanctum), per-token rate limit, audit of write requests, OpenAPI docs.",
+    "type": "digitalku-module",
+    "license": "AGPL-3.0-only",
+    "homepage": "https://www.digitalku.com",
+    "keywords": [
+        "laravel",
+        "digitalku",
+        "api",
+        "sanctum",
+        "openapi"
+    ],
+    "require": {
+        "php": "^8.4",
+        "digitalku-apps/core": "*",
+        "laravel/sanctum": "^4.2"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.15",
+        "laravel/pint": "^1.32",
+        "orchestra/testbench": "^11.3",
+        "pestphp/pest": "^5.3",
+        "pestphp/pest-plugin-laravel": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Digitalku\\Modules\\Api\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Digitalku\\Modules\\Api\\Tests\\": "tests/"
+        }
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../../core"
+        }
+    ],
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

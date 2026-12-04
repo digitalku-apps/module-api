@@ -1,0 +1,12 @@
+{
+    "name": "api",
+    "title": { "id": "API", "en": "API", "ar": "واجهة البرمجة" },
+    "description": {
+        "id": "Token API pribadi berizin terbatas, rate limit per token, audit permintaan yang mengubah data, dokumentasi OpenAPI",
+        "en": "Personal API tokens with limited permissions, per-token rate limit, audit of write requests, OpenAPI docs",
+        "ar": "رموز API شخصية بصلاحيات محدودة، وحد للطلبات لكل رمز، وتدقيق طلبات التعديل، وتوثيق OpenAPI"
+    },
+    "version": "0.1.0",
+    "requires": { "core": "^0.1" },
+    "provider": "Digitalku\\Modules\\Api\\ApiServiceProvider"
+}
